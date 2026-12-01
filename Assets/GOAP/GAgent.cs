@@ -49,7 +49,7 @@ public class GAgent : MonoBehaviour
     {
         if (currentAction != null && currentAction.running)
         {
-            if (currentAction.agent.hasPath && currentAction.agent.remainingDistance < 1f)
+            if (currentAction.agent.hasPath && currentAction.agent.remainingDistance < 1.0f)
             {
                 if (!invoked)
                 {
